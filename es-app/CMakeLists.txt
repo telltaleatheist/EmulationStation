@@ -1,6 +1,8 @@
 project("emulationstation")
 
 set(ES_HEADERS
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/AddonProcess.h
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/AddonRegistry.h
     ${CMAKE_CURRENT_SOURCE_DIR}/src/EmulationStation.h
     ${CMAKE_CURRENT_SOURCE_DIR}/src/FileData.h
     ${CMAKE_CURRENT_SOURCE_DIR}/src/FileSorts.h
@@ -21,6 +23,7 @@ set(ES_HEADERS
     ${CMAKE_CURRENT_SOURCE_DIR}/src/components/TextListComponent.h
 
     # Guis
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/guis/GuiAddon.h
     ${CMAKE_CURRENT_SOURCE_DIR}/src/guis/GuiFastSelect.h
     ${CMAKE_CURRENT_SOURCE_DIR}/src/guis/GuiMetaDataEd.h
     ${CMAKE_CURRENT_SOURCE_DIR}/src/guis/GuiGameScraper.h
@@ -61,6 +64,8 @@ set(ES_HEADERS
 )
 
 set(ES_SOURCES
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/AddonProcess.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/AddonRegistry.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/src/FileData.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/src/FileSorts.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/src/main.cpp
@@ -80,6 +85,7 @@ set(ES_SOURCES
     ${CMAKE_CURRENT_SOURCE_DIR}/src/components/ScraperSearchComponent.cpp
 
     # Guis
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/guis/GuiAddon.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/src/guis/GuiFastSelect.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/src/guis/GuiMetaDataEd.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/src/guis/GuiGameScraper.cpp

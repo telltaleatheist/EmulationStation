@@ -1,0 +1,7 @@
+{
+	"name": "stub",
+	"title": "ADDON STUB",
+	"type": "menu",
+	"mount": "main-menu",
+	"exec": "stub.py"
+}
