@@ -259,6 +259,10 @@ void GuiAddon::showList(const std::string& title, const std::vector<ListItem>& i
 		mMenu->addRow(row);
 	}
 
+	// the same BACK button every ES menu wears; it means whatever the addon
+	// decides "back" means, exactly as the B button does
+	mMenu->addButton("BACK", "back", [this] { sendEvent("back"); });
+
 	mScreen = SCREEN_LIST;
 	addChild(mMenu.get());
 
